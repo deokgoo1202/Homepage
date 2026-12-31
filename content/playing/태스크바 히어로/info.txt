@@ -4,5 +4,4 @@ release: 2026
 platform: PC
 package: Yes
 appid: 3678970
-current: yes
-current_order: 3
+playtime: 145.8

@@ -4,5 +4,3 @@ developer: Blizzard Entertainment
 platform: PlayStation, Windows, Xbox
 package: Yes
 appid: 2344520
-current: yes
-current_order: 2
