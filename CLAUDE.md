@@ -21,6 +21,7 @@
 - 카테고리를 옮기거나 합칠 때는 **목록과 파일을 같이** 옮긴다(`git mv`). 목록만 고쳐서 깨진 그림이 6장 있었다(2026-10-31 정리)
 - 🔴 **카테고리 이름 = 분류 정본의 영문 키** — `Game-Oriented/Studio/.claude/instructions/design/system/system_classification.md`
   - 2026-10-31 40개를 정본 키로 개명했다(`Settings`→`GameOption` · `BMGacha`→`BMSummon` 등, 합침 2: `CharacterSkill`→`Skill` · `PerkPoint`→`TraitPoint`)
+  - 2027-01-01 정본의 11월 개명을 따라갔다: `Mission`→`Assignment` · `TitleQueue`→`ServerQueue` · `Rune`→`SkillTraitImbue` · `BMProductTypeStepUp`→`BMProductTypeStepup` · `RingMenu`→`ShortcutPalette` · `Trait`+`TraitPoint`→`NodeGrowth` · `Alchemy`+`Cooking`→`Craft`
   - 정본에 없는 카테고리는 **검사에서 실패한다.** 새 화면 유형이면 **정본에 먼저 넣고** 그 키로 만든다
   - 예외(게임 시스템이 아님): `detail` · `meme` · `monsterref`(갤러리 탭) · `level_art`(숨김) — `build_archive.py` 의 `NON_SYSTEM`
 - 메뉴의 그룹 · 한글 이름은 `archive.js` 에 **손으로 적지 않는다** — `python build_archive.py --groups` 가 정본에서 `data/archive_groups.json` 을 만든다.
