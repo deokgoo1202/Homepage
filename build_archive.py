@@ -31,13 +31,19 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 
-REF_SRC = r"C:\Users\deokgoo\Desktop\Game-Oriented\References\references"
+# 작업 폴더 위치는 공개 저장소에 적지 않는다 — git 에 안 올리는 local_paths.py 에 WORKSPACE = r"..." 한 줄로 둔다
+try:
+    from local_paths import WORKSPACE
+except ImportError:
+    sys.exit("local_paths.py 가 없다 — 이 폴더에 만들고 WORKSPACE = r\"작업 폴더 경로\" 를 적는다")
+
+REF_SRC = os.path.join(WORKSPACE, "References", "references")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(ROOT, "archive")
 MANIFEST = os.path.join(ROOT, "data", "archive.json")
 SOURCES = os.path.join(ROOT, "data", "archive_sources.json")   # --add 로 붙인 원본의 sha1 → 붙은 경로
 
-CANON = r"C:\Users\deokgoo\Desktop\Game-Oriented\Studio\.claude\instructions\design\system\system_classification.md"
+CANON = os.path.join(WORKSPACE, "Studio", ".claude", "instructions", "design", "system", "system_classification.md")
 GROUPS = os.path.join(ROOT, "data", "archive_groups.json")
 # 게임 시스템이 아니라 정본에 없는 것 — 갤러리 탭(detail · meme · monsterref) · 숨김(level_art)
 NON_SYSTEM = {"detail": "디테일", "meme": "밈", "monsterref": "몬스터 레퍼런스", "level_art": "레벨 아트"}
@@ -169,7 +175,7 @@ def canon_groups(m):
         members.setdefault(g, []).append((i, n))
     groups = [{"key": g, "ko": sections[g], "members": [n for _, n in sorted(members[g])]}
               for g in sections if g in members]
-    return {"source": "Game-Oriented/Studio/.claude/instructions/design/system/system_classification.md",
+    return {"source": "system_classification.md",
             "groups": groups, "labels": dict(sorted(labels.items()))}, missing
 
 

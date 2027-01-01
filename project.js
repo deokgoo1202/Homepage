@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         if (!project) { showError(`'${id}' 프로젝트를 찾을 수 없습니다.`); return; }
 
-        document.title = `${project.title} | Game-Oriented`;
+        document.title = project.title;
         hideLoading();
         renderProjectBg(project);
         renderHero(project);

@@ -1,7 +1,7 @@
 // archive.js — UI Reference Archive (사이드바 + 해시 라우팅 단일 페이지)
 
 // 카테고리 한글명 · 분류 그룹 — 🔴 여기에 손으로 적지 않는다(2026-10-31).
-// build_archive.py --groups 가 분류 정본(Game-Oriented/Studio/.claude/instructions/design/system/system_classification.md)에서
+// build_archive.py --groups 가 분류 정본(system_classification.md)에서
 // data/archive_groups.json 을 만든다. 예전엔 여기 손으로 적었고 «정본 기준»이라 했지만 따로 놀았다.
 let CAT_KO = {};
 let GROUP_DEF = [];      // [[그룹 key, 한글, [카테고리…]]] — 정본에 적힌 순서

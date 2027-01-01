@@ -8,7 +8,7 @@
 ## 로컬 경로
 - 소스: `C:/Users/deokgoo/OneDrive/바탕 화면/OneDrive/05. AX(2026~)/3_Homepage/`
   (옛 표기 `G:/내 드라이브/1_Game Design/20260303_홈페이지/` 는 2026-10-31 확인 시 없다)
-  ⚠️ git 저장소가 OneDrive 안에 있다 — 동기화 충돌 사본(`이름-Game-Oriented.webp`)이 실제로 커밋된 적이 있다(2026-10-31 정리)
+  ⚠️ git 저장소가 OneDrive 안에 있다 — 동기화 충돌 사본(`이름-PC이름.webp`)이 실제로 커밋된 적이 있다(2026-10-31 정리)
 - 이미지/작업 임시 폴더: `C:/Users/deokgoo/Desktop/홈페이지/`
 
 ## UI 레퍼런스 (archive.html) — 🔴 정본은 `data/archive.json`
@@ -17,10 +17,10 @@
   그 뒤 `archive.json` 을 손으로 고쳐 왔다(개명 · 합치기 · note · 영상). **그래서 목록을 처음부터 다시 만들면 안 된다**
 - `python build_archive.py` — **검사만** 한다(깨진 그림 · 목록에 없는 파일 · 개수). 어긋나면 exit 1
 - `python build_archive.py --fix-counts` — 개수 숫자만 고친다
-- `python build_archive.py --add` — `Game-Oriented/References/references/{카테고리}/{게임}/` 의 새 그림을 **뒤에 붙인다**(지우지 않음 · 중복 안 붙임)
+- `python build_archive.py --add` — `{작업 폴더}/References/references/{카테고리}/{게임}/` 의 새 그림을 **뒤에 붙인다**(지우지 않음 · 중복 안 붙임)
   - 올리기 전에 그림을 훑어 **계정 번호(UID) · 친구 목록 · 채팅 · 바탕화면 알림**을 가리거나 뺀다. 젠레스 존 제로는 오른쪽 아래와 프로필 화면에 UID 가 찍힌다(2027-01-01 205장 가림)
 - 카테고리를 옮기거나 합칠 때는 **목록과 파일을 같이** 옮긴다(`git mv`). 목록만 고쳐서 깨진 그림이 6장 있었다(2026-10-31 정리)
-- 🔴 **카테고리 이름 = 분류 정본의 영문 키** — `Game-Oriented/Studio/.claude/instructions/design/system/system_classification.md`
+- 🔴 **카테고리 이름 = 분류 정본의 영문 키** — `{작업 폴더}/Studio/.claude/instructions/design/system/system_classification.md`(작업 폴더 위치 = git 에 안 올리는 `local_paths.py` 의 `WORKSPACE`)
   - 2026-10-31 40개를 정본 키로 개명했다(`Settings`→`GameOption` · `BMGacha`→`BMSummon` 등, 합침 2: `CharacterSkill`→`Skill` · `PerkPoint`→`TraitPoint`)
   - 2027-01-01 정본의 11월 개명을 따라갔다: `Mission`→`Assignment` · `TitleQueue`→`ServerQueue` · `Rune`→`SkillTraitImbue` · `BMProductTypeStepUp`→`BMProductTypeStepup` · `RingMenu`→`ShortcutPalette` · `Trait`+`TraitPoint`→`NodeGrowth` · `Alchemy`+`Cooking`→`Craft`
   - 정본에 없는 카테고리는 **검사에서 실패한다.** 새 화면 유형이면 **정본에 먼저 넣고** 그 키로 만든다
