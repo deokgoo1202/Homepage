@@ -18,6 +18,7 @@
 - `python build_archive.py` — **검사만** 한다(깨진 그림 · 목록에 없는 파일 · 개수). 어긋나면 exit 1
 - `python build_archive.py --fix-counts` — 개수 숫자만 고친다
 - `python build_archive.py --add` — `Game-Oriented/References/references/{카테고리}/{게임}/` 의 새 그림을 **뒤에 붙인다**(지우지 않음 · 중복 안 붙임)
+  - 올리기 전에 그림을 훑어 **계정 번호(UID) · 친구 목록 · 채팅 · 바탕화면 알림**을 가리거나 뺀다. 젠레스 존 제로는 오른쪽 아래와 프로필 화면에 UID 가 찍힌다(2027-01-01 205장 가림)
 - 카테고리를 옮기거나 합칠 때는 **목록과 파일을 같이** 옮긴다(`git mv`). 목록만 고쳐서 깨진 그림이 6장 있었다(2026-10-31 정리)
 - 🔴 **카테고리 이름 = 분류 정본의 영문 키** — `Game-Oriented/Studio/.claude/instructions/design/system/system_classification.md`
   - 2026-10-31 40개를 정본 키로 개명했다(`Settings`→`GameOption` · `BMGacha`→`BMSummon` 등, 합침 2: `CharacterSkill`→`Skill` · `PerkPoint`→`TraitPoint`)
