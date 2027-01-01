@@ -34,7 +34,7 @@ const GAME_KO = {
     Wuthering: '명조: 워더링 웨이브', 왕좌의게임킹스로드: '왕좌의 게임: 킹스로드', 왕좌의게임: '왕좌의 게임',
     Archeland: '아크랜드', LeagueOfLegends: '리그 오브 레전드', 리그오브레전드: '리그 오브 레전드',
     마비노기모바일: '마비노기 모바일', CrusaderKings3: '크루세이더 킹즈 3', SoulStrike: '소울 스트라이크',
-    카오스제로나이트메어: '카오스 제로 나이트메어', AnotherDungeon: '어나더 던전', 블루아카이브: '블루 아카이브',
+    ChaosZeroNightmare: '카오스 제로 나이트메어', AnotherDungeon: '어나더 던전', 블루아카이브: '블루 아카이브',
     GirlsFrontline2: '소녀전선2', ZenlessZoneZero: '젠레스 존 제로', 绝区零: '젠레스 존 제로',
     ArcadiaM: '아르카디아M', 에버소울: '에버소울', SnowBreak: '스노우브레이크', Cyberpunk2077: '사이버펑크 2077',
     브라운더스트2: '브라운더스트2', HeroesOfTheStorm: '히어로즈 오브 더 스톰', メメントモリ: '메멘토 모리',
@@ -51,6 +51,11 @@ const GAME_KO = {
     RoyalMatch: '로얄 매치', 로스트소드: '로스트 소드', 메이플키우기: '메이플 키우기', 블레이드앤소울2: '블레이드 & 소울2',
     콜오브카오스어셈블: '콜 오브 카오스: 어셈블', 넷마블: '넷마블', 엘든링: '엘든 링', 발할라서바이벌: '발할라 서바이벌',
     바람의나라연: '바람의 나라: 연', Rf온라인넥스트: 'RF 온라인 넥스트', 더스타라이트: '더 스타라이트',
+    Diablo4: '디아블로 4', BaldursGate3: '발더스 게이트 3', Hades2: '하데스 2', SekiroShadowsDieTwice: '세키로: 섀도우 다이 트와이스',
+    CookierunCrumble: '쿠키런 크럼블', TorchlightInfinite: '토치라이트: 인피니트', SilverPalace: '실버 팰리스', DokkaebiWorld: '도깨비의 세계',
+    SolEnchant: '솔: 인챈트', PubgBlackBudget: 'PUBG: 블랙 버짓', MongilStarDive: '몬길: STAR DIVE', ZeusGodOfHubris: '제우스: 오만의 신',
+    TotalWarWarhammer3: '토탈 워: 워해머 3', ThereIsNoGameWrongDimension: 'There Is No Game: Wrong Dimension', CatHero: 'Cat Hero',
+    Enshrouded: '인슈라우디드', ArcRaiders: '아크 레이더스',
 };
 function gameKo(name) { return GAME_KO[name] || name; }
 
